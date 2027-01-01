@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.gates/
+.in_use/
+*.bak
+.env*
+pipeline/out/
+node_modules/
+
+# Local/private data
+.venv/
+projects/
+refs/
+clip-memory/
+fal.env
+config.local.json
+*.log
+*.before-*
+*.mp3
+*.wav
+*.mp4
+*.zip
+*.pem
+*.key
+*.pfx

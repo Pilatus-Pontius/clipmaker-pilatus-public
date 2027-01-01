@@ -1,0 +1,17 @@
+{
+  "name": "pilatus-clipmaker-local",
+  "plugins": [
+    {
+      "policy": {
+        "authentication": "ON_USE",
+        "installation": "AVAILABLE"
+      },
+      "name": "clipmaker",
+      "category": "Productivity",
+      "source": {
+        "source": "local",
+        "path": "./"
+      }
+    }
+  ]
+}
